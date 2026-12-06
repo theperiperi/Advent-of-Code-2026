@@ -1,3 +1,4 @@
+import os
 from collections import defaultdict
 
 
@@ -14,7 +15,7 @@ def a(nums):
 
 
 def load_nums():
-    with open("day01/input.txt") as f:
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "input.txt")) as f:
         return [int(line) for line in f if line.strip()]
 
 

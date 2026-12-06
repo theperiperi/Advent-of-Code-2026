@@ -1,8 +1,9 @@
+import os
 from a import min_period
 
 
 def load():
-    with open(__import__("os").path.join(__import__("os").path.dirname(__file__), "input.txt")) as f:
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "input.txt")) as f:
         return "".join(line.strip() for line in f)
 
 

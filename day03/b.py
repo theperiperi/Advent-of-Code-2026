@@ -1,3 +1,4 @@
+import os
 def b(grid):
     trees = {(r, c) for r, row in enumerate(grid) for c, ch in enumerate(row) if ch == "#"}
     pts = list(trees)
@@ -12,7 +13,7 @@ def b(grid):
 
 
 def load_grid():
-    with open("day03/input.txt") as f:
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "input.txt")) as f:
         return [line.strip() for line in f if line.strip()]
 
 
